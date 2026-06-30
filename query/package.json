@@ -1,0 +1,12 @@
+{
+  "name": "buaa-judge-submit-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local helper scripts for submitting BUAA Judge retriever sources and recording timings.",
+  "scripts": {
+    "judge:submit": "node tools/judge-submit.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.60.0"
+  }
+}
